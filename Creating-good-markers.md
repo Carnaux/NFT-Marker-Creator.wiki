@@ -41,10 +41,10 @@ and this minimalist image:
 
 ### Visual complexity
 
-  The visual complexity of an image is given by the amount of information that it has, for example, the minimalist image has just shades of yellow and black and just two people and a tiny boat, while the pinball has a lot of colors and shapes. 
-  
-  The overflow of information from the pinball image gives the tracking software a lot of interesting points to look for, points that are unique and easy to recognize, these points are called features. So when trying to generate a marker,the pinball image will result in much more features to track than the minimalist.
-  
+The visual complexity of an image is given by the amount of information that it has, for example, the minimalist image has just shades of yellow and black and just two people and a tiny boat, while the pinball has a lot of colors and shapes.
+
+The overflow of information from the pinball image gives the tracking software a lot of interesting points to look for, points that are unique and easy to recognize, these points are called features. So when trying to generate a marker, the pinball image will result in many more features to track than the minimalist.
+
 ### Resolution
 
 ### The physical marker/image
