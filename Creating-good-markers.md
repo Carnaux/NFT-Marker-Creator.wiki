@@ -7,7 +7,7 @@ The first thing you should know is that the Marker Creator has a Confidence mete
 </p>
 
 
-[If you are in a hurry](#conclusion)
+#### [If you are in a hurry and don't want to read it all](#conclusion)
 
 
 ## Choosing an image
@@ -44,13 +44,20 @@ and this minimalist image:
 
 ### Visual complexity
 
-The visual complexity of an image is given by the amount of information that it has, for example, the minimalist image has just shades of yellow and black and just two people and a tiny boat, while the pinball has a lot of colors and shapes.
+The visual complexity of an image is given by the amount of information that it has, for example, the minimalist image has just shades of yellow and black and just three people and a tiny boat, while the pinball has a lot of colors and shapes.
 
 The overflow of information from the pinball image gives the tracking software a lot of interesting points to look for, points that are unique and easy to recognize, these points are called features. So when trying to generate a marker, the pinball image will result in many more features to track than the minimalist.
 
 ### Resolution
 
 The size of an image is another factor really important when creating a marker
+
+
+<img src="./images/lowRes.png" width="200"/> 
+<br>
+<img src="./images/hiRes.png" width="200"/> 
+
+
 
 ### The physical marker/image
  
