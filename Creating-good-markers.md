@@ -6,7 +6,9 @@ The first thing you should know is that the Marker Creator has a Confidence mete
   <img src="./images/confidence.png">
 </p>
 
-<a href="#end">If you are in a hurry</a>
+
+[If you are in a hurry](#conclusion)
+
 
 ## Choosing an image
 
@@ -52,4 +54,5 @@ The size of an image is another factor really important when creating a marker
 
 ### The physical marker/image
  
-<p id="end"></p>
+
+### Conclusion
