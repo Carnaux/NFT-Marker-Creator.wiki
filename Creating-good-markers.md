@@ -52,17 +52,40 @@ The overflow of information from the pinball image gives the tracking software a
 
 The size of an image is another factor really important when creating a marker, the resolution defines how detailed the elements are. Big resolutions, like 4K, have a lot of pixels in one image, for example, the minimalist image is 4000 in width and 2104 in height, to get the number of pixels you just multiply the width by the height, resulting in 8.416.000 pixels. 
 
-8 million pixels is a lot of pixels, enough to display even the little elements with great detail and clarity, while a smaller image doesn't have enough pixels, so the elements can become blurred and lose definition.
+8 million pixels is a lot of pixels, enough to display even the little elements with great detail and clarity, while a smaller image doesn't have enough pixels, so the elements become blurred and lose definition. 
 
 
-| <img src="./images/lowRes.png" width="200"/>  |  Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬ |
+<!-- | <img src="./images/lowRes.png" width="200"/>  | Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬ |
 | ------------------- | ------------------- |
-|  <img src="./images/hiRes.png" width="200"/> |  <strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 |
+|  <img src="./images/hiRes.png" width="200"/> | <strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 | -->
 
-
+<table align="center">
+  <tr>
+    <th><img src="./images/lowRes.png" width="200"/></th>
+    <td><strong>Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬</td>
+  </tr>
+  <tr>
+    <th><img src="./images/hiRes.png" width="200"/></th>
+    <td><strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 </td>
+  </tr>
+</table>
 
 
 ### The physical marker/image
  
+ After you generated a marker and while using an AR app, you will need to aim your camera at the image used to create the marker. This image can be printed or displayed in a screen, but some properties applies to both of them.
+
+The distance between the camera and the marker will influence in your user experience. There is a limit on how far the software will detect the marker, so if you printed an image in a business card or is using an small screen you need to get close to the marker, and to big markers like banners and eletronic outdoors, you need to stay at some distance.
+
+If you are using printed markers make sure that the colors are good, and watch out for thing papers because they aren't totally opaque and can let pass the color of the table or wherever it is on top of.
+
+If you are using screens check the luminosity of your device, it can over expose the camera that you are using and that will cause auto focus and/or white balacing, this automatic adjustments will throw off the colors and definition of the marker.
+
+
+layout
+[ image 1 - image 2]
+[       image 3    ]
+
+[image pinball too close, too far, and optimal distance using ar.js example]
 
 ### Conclusion
