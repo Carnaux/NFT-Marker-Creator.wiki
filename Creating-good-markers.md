@@ -1,10 +1,10 @@
 # Creating Good Markers
 
-Creating markers is fairly easy, just pick a image that you want and use the [WEB APP](https://carnaux.github.io/NFT-Marker-Creator/) or the [NODE APP](https://github.com/Carnaux/NFT-Marker-Creator). 
+Creating markers is fairly easy, just pick an image that you want and use the [WEB APP](https://carnaux.github.io/NFT-Marker-Creator/) or the [NODE APP](https://github.com/Carnaux/NFT-Marker-Creator). 
 
  The first thing you should know is that the Marker Creator has a Confidence meter, its purpose is to tell you if your marker will be good or bad, so always check it before creating a marker.
 
-If your marker doesn't work and you want to know why, or if you want to get a deeper knowledge on how to make one that will always work, you can read this guide. It will help you understand what can influence the quality of the markers.
+If your marker doesn't work and you want to know why, or if you want to get a deeper knowledge of how to make one that will always work, you can read this guide. It will help you understand what can influence the quality of the markers.
 
 
 <p align="center">
@@ -82,7 +82,7 @@ If you are using screens check the luminosity of your device, it can overexpose 
 
 Your camera can make a good marker not work at all, lower resolution cameras usually work better when they are close to the markers.
 
-Also keep in mind that the luminosity of your enviroment will influence heavily in the performance of the app, strong lights cause reflections that can make your marker appear totally white.
+Also keep in mind that the luminosity of your environment will influence heavily in the performance of the app, strong lights cause reflections that can make your marker appear white.
 
 ### Conclusion
 
