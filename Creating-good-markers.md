@@ -55,20 +55,9 @@ The size of an image is another factor really important when creating a marker, 
 8 million pixels is a lot of pixels, enough to display even the little elements with great detail and clarity, while a smaller image doesn't have enough pixels, so the elements become blurred and lose definition. 
 
 
-<!-- | <img src="./images/lowRes.png" width="200"/>  | Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬ |
+| <img src="./images/lowRes.png" width="200"/>  | Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬ |
 | ------------------- | ------------------- |
-|  <img src="./images/hiRes.png" width="200"/> | <strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 | -->
-
-<table align="center">
-  <tr>
-    <th><img src="./images/lowRes.png" width="200"/></th>
-    <td><strong>Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬</td>
-  </tr>
-  <tr>
-    <th><img src="./images/hiRes.png" width="200"/></th>
-    <td><strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 </td>
-  </tr>
-</table>
+|  <img src="./images/hiRes.png" width="200"/> | <strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 |
 
 
 ### The physical marker/image
