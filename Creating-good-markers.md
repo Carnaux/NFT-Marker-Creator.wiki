@@ -6,6 +6,7 @@ The first thing you should know is that the Marker Creator has a Confidence mete
   <img src="./images/confidence.png">
 </p>
 
+<a href="#end">If you are in a hurry</a>
 
 ## Choosing an image
 
@@ -47,6 +48,8 @@ The overflow of information from the pinball image gives the tracking software a
 
 ### Resolution
 
+The size of an image is another factor really important when creating a marker
+
 ### The physical marker/image
  
-
+<p id="end"></p>
