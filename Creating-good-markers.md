@@ -62,13 +62,13 @@ The size of an image is another factor really important when creating a marker, 
 
 ### The physical marker/image
  
- After you generated a marker and while using an AR app, you will need to aim your camera at the image used to create the marker. This image can be printed or displayed in a screen, but some properties applies to both of them.
+ After you generated a marker and while using an AR app, you will need to aim your camera at the image used to create the marker. This image can be printed or displayed on a screen, but some properties apply to both of them.
 
-The distance between the camera and the marker will influence in your user experience. There is a limit on how far the software will detect the marker, so if you printed an image in a business card or is using an small screen you need to get close to the marker, and to big markers like banners and eletronic outdoors, you need to stay at some distance.
+The distance between the camera and the marker will influence your user experience. There is a limit on how far the software will detect the marker, so if you printed an image in a business card or is using a small screen you need to get close to the marker, and too big markers like banners and electronic outdoors, you need to stay at some distance.
 
 If you are using printed markers make sure that the colors are good, and watch out for thing papers because they aren't totally opaque and can let pass the color of the table or wherever it is on top of.
 
-If you are using screens check the luminosity of your device, it can over expose the camera that you are using and that will cause auto focus and/or white balacing, this automatic adjustments will throw off the colors and definition of the marker. The following images are printscreen of the AR.js NFT example:
+If you are using screens check the luminosity of your device, it can overexpose the camera that you are using and that will cause autofocus and/or white balancing, these automatic adjustments will throw off the colors and definition of the marker. The following images are printscreens of the AR.js NFT example:
 
 
 | <img src="./images/tooFar.png" width="200"/>  | <img src="./images/tooBright.png" width="200"/>|<img src="./images/optimal.png" width="200"/>|
@@ -81,9 +81,9 @@ Also keep in mind that the luminosity of your enviroment will influence heavily 
 
 ### Conclusion
 
-If you want markers that will always work, use images that have a lot of information in them and that are high resolution, the pinball image is the best example. If you are going to print the image, make sure that it is a good print. If you are going to use screens, check the device luminosity. And always keep in mind that the enviroment luminosity and you camera can make it not work.
+If you want markers that will always work, use images that have a lot of information in them and that are high resolution, the pinball image is the best example. If you are going to print the image, make sure that it is a good print. If you are going to use screens, check the device luminosity. And always keep in mind that the environment luminosity and your camera can make it not work.
 
-Some other configurations of the three properties can work, for example, the minimalist image will not work with small prints, like business cards, but it may work with larger prints and high resulution cameras because they will show those little details that otherwise would be blurred. 
+Some other configurations of the three properties can work, for example, the minimalist image will not work with small prints, like business cards, but it may work with larger prints and high-resolution cameras because they will show those little details that otherwise would be blurred. 
 
 Always experiment, this is the best way to you be sure that the image you want will work with your project!
 
