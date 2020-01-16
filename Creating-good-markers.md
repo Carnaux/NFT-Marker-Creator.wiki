@@ -50,12 +50,15 @@ The overflow of information from the pinball image gives the tracking software a
 
 ### Resolution
 
-The size of an image is another factor really important when creating a marker
+The size of an image is another factor really important when creating a marker, the resolution defines how detailed the elements are. Big resolutions, like 4K, have a lot of pixels in one image, for example, the minimalist image is 4000 in width and 2104 in height, to get the number of pixels you just multiply the width by the height, resulting in 8.416.000 pixels. 
+
+8 million pixels is a lot of pixels, enough to display even the little elements with great detail and clarity, while a smaller image doesn't have enough pixels, so the elements can become blurred and lose definition.
 
 
-<img src="./images/lowRes.png" width="200"/> 
-<br>
-<img src="./images/hiRes.png" width="200"/> 
+| <img src="./images/lowRes.png" width="200"/>  |  Resolution: 400 x 210<br>Zoom: 800%<br>Number of pixels:  84.000‬ |
+| ------------------- | ------------------- |
+|  <img src="./images/hiRes.png" width="200"/> |  <strong>Resolution: 4000 x 2104<br>Zoom: 800%<br>Number of pixels: 8.416.000 |
+
 
 
 
