@@ -1,6 +1,11 @@
 # Creating Good Markers
 
-The first thing you should know is that the Marker Creator has a Confidence meter, its purpose is to tell you if your marker will be good or bad, so always check it before creating a marker.
+Creating markers is fairly easy, just pick a image that you want and use the [WEB APP](https://carnaux.github.io/NFT-Marker-Creator/) or the [NODE APP](https://github.com/Carnaux/NFT-Marker-Creator). 
+
+ The first thing you should know is that the Marker Creator has a Confidence meter, its purpose is to tell you if your marker will be good or bad, so always check it before creating a marker.
+
+If your marker doesn't work and you want to know why, or if you want to get a deeper knowledge on how to make one that will always work, you can read this guide. It will help you understand what can influence the quality of the markers.
+
 
 <p align="center">
   <img src="./images/confidence.png">
